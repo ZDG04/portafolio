@@ -6,7 +6,12 @@ const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jb" });
 
 export const metadata = {
   title: "Zarith Gómez · Portafolio",
-  description: "Desarrollador frontend. Proyectos, experiencia y contacto.",
+  description: "Ingeniera de Datos, desarrollo, ciberseguridad.",
+  icons: {
+    icon: "/sakura.png",
+    shortcut: "/sakura.png",
+    apple: "/sakura.png"
+  }
 };
 
 export const viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
