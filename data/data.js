@@ -75,8 +75,8 @@ export const filters = [
 ];
 
 export const philosophy = [
-  { title: "Mi ???", text: "Mezclo inspiración y tecnología moderna para crear interfaces únicas, rápidas y agradables de usar. Reemplaza este texto por el tuyo." },
-  { title: "Mi misión", text: "Convertir ideas complejas en productos claros, responsivos y accesibles que conecten con las personas." },
+  { title: "Quien soy", text: "Me gusta seguir aprendiendo y ponerme a prueba, me gustan los datos y la ciberseguridad" },
+  { title: "Mi misión", text: "Convertir datos soluciones para problemas." },
 ];
 
 export const stack = [
@@ -109,9 +109,9 @@ export const experience = [
 ];
 
 export const hobbies = [
-  { icon: "game", title: "Videojuegos", text: "Aventuras y mundos abiertos" },
-  { icon: "music", title: "Música", text: "Mi banda sonora al programar" },
+  { icon: "star", title: "Hapkido", text: "Cinturon Blanco" },
+  { icon: "music", title: "Música", text: "Mis artistas favoritos al programar" },
   { icon: "camera", title: "Fotografía", text: "Paisajes de mi tierra" },
-  { icon: "book", title: "Lectura", text: "Tecnología y ficción" },
+  { icon: "book", title: "Tejer", text: "Crochet y dos agujas" },
 ];
 

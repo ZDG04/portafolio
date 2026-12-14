@@ -25,7 +25,7 @@ export default function Hero() {
   const typed = useTyped(profile.roles);
   return (
     <section id="inicio" className="py-20 sm:py-28">
-      <p className="mb-4 flex items-center gap-2 text-xs text-pink"><Icon name="spark" />Disponible para proyectos</p>
+      <p className="mb-4 flex items-center gap-2 text-xs text-pink"><Icon name="spark" />Con disposición para asumir nuevos proyectos</p>
       <h1 className="font-serif text-6xl font-semibold leading-[0.95] sm:text-8xl">
         Hola, soy <span className="grad-text">{profile.name}</span>
       </h1>
